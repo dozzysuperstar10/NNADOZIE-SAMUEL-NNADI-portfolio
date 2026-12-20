@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NNADOZIE SAMUEL NNADI | Cloud & DevOps Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111a31;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 70px 10%;
+            background: linear-gradient(120deg, #111a31, #182c54);
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 7vw, 68px);
+            line-height: 1.15;
+            color: #38bdf8;
+        }
+
+        .hero h2 {
+            margin-top: 15px;
+            color: #a78bfa;
+            font-size: 27px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 20px 0;
+            color: #d1d5db;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #07111f;
+            padding: 12px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            width: fit-content;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #17233e;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334466;
+        }
+
+        .card h3 {
+            color: #a78bfa;
+            margin-bottom: 10px;
+        }
+
+        .card p, section p {
+            color: #cbd5e1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111a31;
+            color: #94a3b8;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>NSN.</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <p>WELCOME TO MY PROFESSIONAL PORTFOLIO</p>
+    <h1>NNADOZIE<br>SAMUEL NNADI</h1>
+    <h2>Cloud & DevOps Engineer</h2>
+    <p>
+        I build, automate and deploy reliable cloud infrastructure
+        and modern applications using AWS, Linux, Docker,
+        Terraform and CI/CD technologies.
+    </p>
+    <a href="#projects" class="btn">Explore My Projects</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am an aspiring Cloud and DevOps Engineer passionate about
+        cloud computing, infrastructure automation, software deployment
+        and modern development practices. I enjoy solving technical
+        problems and building scalable, secure and reliable systems.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Cloud Computing</h3>
+            <p>AWS EC2, S3, IAM, VPC, CloudFront and CloudWatch.</p>
+        </div>
+        <div class="card">
+            <h3>Linux</h3>
+            <p>Amazon Linux, Ubuntu, Bash and SSH administration.</p>
+        </div>
+        <div class="card">
+            <h3>DevOps Tools</h3>
+            <p>Git, GitHub, Jenkins, Docker and Docker Compose.</p>
+        </div>
+        <div class="card">
+            <h3>Infrastructure</h3>
+            <p>Terraform, Ansible and Infrastructure as Code.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Featured Projects</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>AWS Portfolio Hosting</h3>
+            <p>Static website deployment using Amazon S3 and CloudFront.</p>
+        </div>
+        <div class="card">
+            <h3>End-to-End DevOps Pipeline</h3>
+            <p>Automated application deployment using Jenkins, Docker,
+            Terraform and AWS EC2.</p>
+        </div>
+        <div class="card">
+            <h3>Infrastructure Automation</h3>
+            <p>Cloud infrastructure provisioning with Terraform
+            and server configuration using Ansible.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>GitHub: github.com/dozzysuperstar10</p>
+    <p>Email: Lovesamuel1946@gmaily.com</p>
+    <p>LinkedIn: www.linkedin.com/in/nnadozie-nnadi-263184152</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 NNADOZIE SAMUEL NNADI | Cloud & DevOps Engineer</p>
+</footer>
+
+</body>
+</html>
